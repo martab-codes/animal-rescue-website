@@ -7,7 +7,7 @@ body {
 main {
     margin: 5%;
 }
-#about {
+#about, #animals {
     text-align: center;
 }
 nav {
@@ -152,4 +152,52 @@ footer a:hover {
 .copyright {
     text-align: center;
     margin-top: 30px;
+}
+.aboutus {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/aboutus.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 35px;
+}
+#Paws img {
+    width: auto;
+    height: 400px;
+    display: block;
+    margin: 10px auto;
+}
+#location img, #team img {
+    width: auto;
+    height: 500px;
+    display: block;
+    margin: 20px auto;
+}
+.contact {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/contact.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 35px;
 }
