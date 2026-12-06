@@ -6,7 +6,39 @@
         <title>Paws & Co.</title>
         <link rel="stylesheet" href="css/style.css">
     </head> 
-    <body>
-        <h1>Adoption form</h1>
-    </body>
+    <main class="container">
+        <h1 class="title center">Adoption form</h1>
+        <p class="description center">Please fill out the form below to register your interest in adopting a pet.</p>
+        <form>
+            <fieldset>
+                <legend>Your Information</legend>
+                <label for="full-name">Full name: </label>
+                <input type="text" name="full-name" id="full-name" required placeholder="E.g., Jane Doe"></input>
+                <label for="email">Email: </label>
+                <input type="email" name="email" id="email" required placeholder="E.g., janedoe@gmail.com"></input>
+                <label for="tel">Telephone: </label>
+                <input type="tel" name="tel" id="tel" required placeholder="E.g., 0123456789"></input>
+                <label for="notes">Why would you like to adopt?</label>
+                <textarea id="notes" rows="4" cols="50"></textarea>
+            </fieldset>
+            <fieldset>
+                <legend>Environment</legend>
+                <label>Type of property</label>
+                <input type="radio"
+                <label>Do you have other pets?</label>
+            </fieldset>
+            <fieldset>
+                <legend>Pet preferences</legend>
+                <label for="notes">Do you have a preferred animal?</label>
+                <textarea id="notes" rows="4" cols="50"></textarea>
+            </fieldset>
+            <fieldset>
+                <button type="submit" class="submit-btn">Submit Form</button>
+            </fieldset>
+            <fieldset>
+                <legend>Agree to requirements</legend>
+                <input type="checkbox">
+            </fieldset>
+        </form>
+    </main>
 </html>

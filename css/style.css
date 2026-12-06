@@ -201,3 +201,58 @@ footer a:hover {
     color: white;
     font-size: 35px;
 }
+.container {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #260F08;
+    color: #F9E7E1;
+    box-shadow: 0 5px 15px black;
+}
+.center {
+    text-align: center;
+}
+.description {
+    font-size: 1.2rem;
+}
+fieldset {
+    border: 1px solid #F3CFC4;
+    border-radius: 5px;
+    margin: 20px 0;
+    padding: 20px;
+}
+fieldset legend {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+label {
+    font-size: 1.2rem;
+    display: block;
+    margin: 10px 0;
+}
+input, textarea {
+    background-color: #F9E7E1;
+    border-radius: 5px;
+    width: 95%;
+    border: 1px solid #F3CFC4;
+    padding: 10px;
+}
+input, input::placeholder, textarea {
+    color:#260F08;
+}
+.submit-btn {
+    cursor: pointer;
+    background-color: #5B2C46;
+    color:#F9E7E1;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    display: block;
+    margin: auto;
+}
+.submit-btn:hover {
+    background-color: #68405C;
+}
