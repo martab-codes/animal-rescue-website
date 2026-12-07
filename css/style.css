@@ -256,3 +256,29 @@ input, input::placeholder, textarea {
 .submit-btn:hover {
     background-color: #68405C;
 }
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+}
+input:focus, textarea:focus {
+  border-color: #23099F;
+  outline: none;
+}
+.radio-group input[type="radio"]:checked {
+  border-color: #F3CFC4;
+  background-color: #68405C;
+}
+.radio-group label:has(+ input[type="radio"]:checked) {
+    color: #F9E7E1;
+}
+
+input:first-of-type {
+  border-radius: 10px;
+}
+.radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
