@@ -7,28 +7,42 @@
         <link rel="stylesheet" href="css/style.css">
     </head> 
     <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/logopeach.png" alt="Paws & Co. homepage">
+                </a>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About us</a></li>
+                    <li><a href="adopt.html">Adopt</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
         <div class="container">
             <h1>Volunteer Application Form</h1>
-        <form>
-            <label for="name">Name</label>
-            <input type="text" id="name">
-            <label for="email">Email</label>
-            <input type="email" id="email">
-            <label for="position">Choose position</label>
-            <select id="position">
-                <option>Foster</option>
-                <option>Vet</option>
-            </select>
-            <fieldset class="radio-group">
-                <label for="Full-time">Full-time</label>
-                <input type="radio" name="availability" id="Full-time">
-                <label for="Part-time">Part-time</label>
-                <input type="radio" name="availability" id="Part-time">
-                <label for="message">Additional Information</label>
-                <textarea id="message"></textarea>
-                <button type="submit" class="submit-btn">Submit</button>
-            </fieldset>
-        </form>
-    </div>
+            <form action="https://volunteer-demo.martabcodes.org" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name">
+                <label for="email">Email</label>
+                <input type="email" id="email">
+                <label for="position">Choose position</label>
+                <select id="position">
+                    <option>Foster</option>
+                    <option>Vet</option>
+                </select>
+                <fieldset class="radio-group">
+                    <label for="Full-time">Full-time</label>
+                    <input type="radio" name="availability" id="Full-time">
+                    <label for="Part-time">Part-time</label>
+                    <input type="radio" name="availability" id="Part-time">
+                    <label for="message">Additional Information</label>
+                    <textarea id="message"></textarea>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </fieldset>
+            </form>
+        </div>
     </body>
 </html>

@@ -6,39 +6,59 @@
         <title>Paws & Co.</title>
         <link rel="stylesheet" href="css/style.css">
     </head> 
-    <main class="container">
-        <h1 class="title center">Adoption form</h1>
-        <p class="description center">Please fill out the form below to register your interest in adopting a pet.</p>
-        <form>
-            <fieldset>
-                <legend>Your Information</legend>
-                <label for="full-name">Full name: </label>
-                <input type="text" name="full-name" id="full-name" required placeholder="E.g., Jane Doe"></input>
-                <label for="email">Email: </label>
-                <input type="email" name="email" id="email" required placeholder="E.g., janedoe@gmail.com"></input>
-                <label for="tel">Telephone: </label>
-                <input type="tel" name="tel" id="tel" required placeholder="E.g., 0123456789"></input>
-                <label for="notes">Why would you like to adopt?</label>
-                <textarea id="notes" rows="4" cols="50"></textarea>
-            </fieldset>
-            <fieldset>
-                <legend>Environment</legend>
-                <label>Type of property</label>
-                <input type="radio">
-                <label>Do you have other pets?</label>
-            </fieldset>
-            <fieldset>
-                <legend>Pet preferences</legend>
-                <label for="notes">Do you have a preferred animal?</label>
-                <textarea id="notes" rows="4" cols="50"></textarea>
-            </fieldset>
-            <fieldset>
-                <legend>Agree to requirements</legend>
-                <input type="checkbox">
-            </fieldset>
-            <fieldset>
-                <button type="submit" class="submit-btn">Submit Form</button>
-            </fieldset>
-        </form>
-    </main>
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/logopeach.png" alt="Paws & Co. homepage">
+                </a>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About us</a></li>
+                    <li><a href="adopt.html">Adopt</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <section class="Adoptionform">
+                 <h1>Adoption form</h1>
+            </section>
+        </header>
+        <main class="container">
+            <h1 class="title center">Adoption form</h1>
+            <p class="description center">Please fill out the form below to register your interest in adopting a pet.</p>
+            <form action="https://adoption-demo.martabcodes.org" method="post">
+                <fieldset>
+                    <legend>Your Information</legend>
+                    <label for="full-name">Full name: </label>
+                    <input type="text" name="full-name" id="full-name" required placeholder="E.g., Jane Doe"></input>
+                    <label for="email">Email: </label>
+                    <input type="email" name="email" id="email" required placeholder="E.g., janedoe@gmail.com"></input>
+                    <label for="tel">Telephone: </label>
+                    <input type="tel" name="tel" id="tel" required placeholder="E.g., 0123456789"></input>
+                    <label for="notes">Why would you like to adopt?</label>
+                    <textarea id="notes" rows="4" cols="50"></textarea>
+                </fieldset>
+                <fieldset>
+                    <legend>Environment</legend>
+                    <label>Type of property</label>
+                    <input type="radio">
+                    <label>Do you have other pets?</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Pet preferences</legend>
+                    <label for="notes">Do you have a preferred animal?</label>
+                    <textarea id="notes" rows="4" cols="50"></textarea>
+                </fieldset>
+                <fieldset>
+                    <legend>Agree to requirements</legend>
+                    <input type="checkbox" required>
+                </fieldset>
+                <fieldset>
+                    <button type="submit" class="submit-btn">Submit Form</button>
+                </fieldset>
+            </form>
+        </main>
+    </body>
+    
 </html>
