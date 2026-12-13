@@ -5,8 +5,9 @@ body {
     color:#260F08;
 }
 main {
-    margin: 5%;
-}
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;}
 #about, #animals {
     text-align: center;
 }
@@ -183,7 +184,7 @@ footer a:hover {
     display: block;
     margin: 20px auto;
 }
-.contact {
+.contact-header {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
         url("../images/contact.jpg");
@@ -281,4 +282,92 @@ input:first-of-type {
     display: inline-flex;
     align-items: center;
     gap: 5px;
+}
+.contact {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    max-width: 900px;
+    margin: 60px auto;
+}
+.contact-info, .contact-social {
+    flex: 1;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+}
+.contact-social ul {
+    list-style: none;
+    padding: 0;
+}
+.contact-social li {
+    margin: 15px 0;
+}
+.contact-social a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+.contact-social img {
+    width: 25px;
+    height: 25px;
+}
+.contact-social a:hover {
+    color: #5B2C46;
+    transform: translateX(5px);
+    transition: 0.3s ease;
+}
+.adopt {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/Dog3.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 35px;
+}
+.ready {
+    background-color: #F3CFC4;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 40px 0;
+    border-radius: 15px;
+}
+.requirements {
+    padding: 20px 10px;
+    line-height: 1.7;
+}
+
+.requirements h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.adoptionform h1 {
+    text-align: center;
+}
+.donate {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/donate.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 35px;
 }
